@@ -61,4 +61,4 @@ The raw file is in [`data/`](data/) and is never edited.
 
 ## Author
 **Mansi Patel** · MSc Business Intelligence and Analytics
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/MansiPatel-0103)
+[LinkedIn](https://www.linkedin.com/in/mansipatel01) · [GitHub](https://github.com/MansiPatel-0103)
